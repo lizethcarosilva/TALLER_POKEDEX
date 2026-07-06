@@ -1,0 +1,19 @@
+{
+  "name": "taller_pokedex",
+  "version": "1.0.0",
+  "description": "",
+  "main": "explorar.js",
+  "scripts": {
+    "explorar": "node explorar.js",
+    "start": "node pokedex.js",
+    "demo": "node demo.js",
+    "listar": "node listar-todos.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
